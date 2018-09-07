@@ -5,6 +5,7 @@ https://blog.cleancoder.com/uncle-bob/2018/08/28/CraftsmanshipMovement.html
 Blockchain:
 
 Tutorials: https://www.codementor.io
+
 https://steemit.com/cryptocurrency/@killjoy/the-different-proofs-of-crypto-currency
 https://www.investinblockchain.com/periodic-table-cryptocurrencies/
 https://www.coininsider.com/proof-of-work-mining-algorithms/
